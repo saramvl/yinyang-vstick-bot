@@ -1,0 +1,32 @@
+# Secrets
+.env
+
+# Local database
+bot.db
+*.db
+*.sqlite
+*.sqlite3
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Ignore generated files inside these folders
+downloads/*
+outputs/*
+
+# But keep the folders themselves
+!downloads/.gitkeep
+!outputs/.gitkeep
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# PyCharm
+.idea/
+
+# Logs
+*.log
